@@ -63,7 +63,7 @@ author_profile: true
 
 ***<ins>Co-author publications</ins>***
 
-23\. Laila Howar and 26 others, including **Yaowei Li**. "Quantification of the effect of kinetic uncertainties on photochemical loss of ozone in the midlatitude stratosphere." *Journal of Geophysical Research: Atmospheres*. [*accepted*]
+23\. Laila Howar and 26 others, including **Yaowei Li**. "Quantification of the effect of kinetic uncertainties on photochemical loss of ozone in the midlatitude stratosphere." *Journal of Geophysical Research: Atmospheres*. [[link](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026JD047947)]
 
 22\. Jian Guan, Benjamin Santer, Peidong Wang, Qiang Fu, Rolando Garcia, **Yaowei Li**, Kane Stone, Douglas Kinnison, Jun Zhang, Gabriel Chiodo, Jean-Francois Lamarque, Susan Solomon. (2026) "The emergence of human influence on the ozone layer by the 1960s." *Proceedings of the National Academy of Sciences* [[link](https://www.pnas.org/doi/abs/10.1073/pnas.2608286123)]
 
